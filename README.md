@@ -21,7 +21,7 @@
 | База про LLM: цикл обучения ([Презентация](https://docs.google.com/presentation/d/1KnByTWXRN9UP91Qt50xTPzVAVldldfbBF8-oXb5G98A/edit?usp=sharing)) | 18.11.26 | DIY Трансформер ([Тетрадка](https://colab.research.google.com/drive/1qJsYOyGnyRusRu03tDcf6BvyDq-mtVRh?usp=sharing)), ([мастер-тетрадка](https://drive.google.com/file/d/16AAo3nJMK3V3x_zh3BvFq2cu_orpRQlF/view?usp=sharing)), ([визуализашка](https://bbycroft.net/llm)), ([еще одно полезное видево](https://www.youtube.com/watch?v=kCc8FmEb1nY))| 09.12.26 |
 | Специальные языковые модели (MoE, reasoning, агенты) ([Презентация](https://docs.google.com/presentation/d/1wwg1efus34_nVGF6HtOydLelKmkM82G1QvHXnzBn6xE/edit?usp=sharing)) | 25.11.26 | ([Fine-tuning](https://drive.google.com/file/d/18mPNZOioi87BcXxHouXZsd7FTftDFeQx/view?usp=sharing)) | 10.12.26 |
 | Дообучение: подходы (SFT, RLHF, DPO) ([Презентация](https://docs.google.com/presentation/d/16Ftvwo5Jfao9i0bOy6iEkUnmldDSxB-XHgMNrm72zxk/edit?usp=sharing)) | 02.12.2026 | ([Fine-tuning](https://drive.google.com/file/d/18mPNZOioi87BcXxHouXZsd7FTftDFeQx/view?usp=sharing)) | 10.12.26 |
-| Дообучение: оптимизации (адаптеры, квантизация) | 09.12.2026 | — | — |
+| Дообучение: оптимизации (адаптеры, квантизация) | 09.12.2026 | ([Про RLHF и квантизацию](https://drive.google.com/file/d/1KIA9Yd8flSPVO1D9Q_FPXnJGErA7-uym/view?usp=sharing)) | 16.12.2026 |
 | Эмбеддеры и RAG | 16.12.2026 | — | — |
 | __НОВЫЙ ГОД__ |
 | Инфраструктура 1: железо и рядом | [TBA] | — | — |
