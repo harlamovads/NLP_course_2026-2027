@@ -22,7 +22,7 @@
 | Специальные языковые модели (MoE, reasoning, агенты) ([Презентация](https://docs.google.com/presentation/d/1wwg1efus34_nVGF6HtOydLelKmkM82G1QvHXnzBn6xE/edit?usp=sharing)) | 25.11.26 | ([Fine-tuning](https://drive.google.com/file/d/18mPNZOioi87BcXxHouXZsd7FTftDFeQx/view?usp=sharing)) | 10.12.26 |
 | Дообучение: подходы (SFT, RLHF, DPO) ([Презентация](https://docs.google.com/presentation/d/16Ftvwo5Jfao9i0bOy6iEkUnmldDSxB-XHgMNrm72zxk/edit?usp=sharing)) | 02.12.2026 | ([Fine-tuning](https://drive.google.com/file/d/18mPNZOioi87BcXxHouXZsd7FTftDFeQx/view?usp=sharing)) | 10.12.26 |
 | Дообучение: оптимизации (адаптеры, квантизация) ([Презентация](https://docs.google.com/presentation/d/1feG6NiCvo4vuHLpsP8Zvfq268Past29QdClkz0X8Imk/edit?usp=sharing)) | 09.12.2026 | ([Про RLHF и квантизацию](https://drive.google.com/file/d/1KIA9Yd8flSPVO1D9Q_FPXnJGErA7-uym/view?usp=sharing)) | 16.12.2026 |
-| Эмбеддеры и RAG ([Презентация](https://docs.google.com/presentation/d/1j1PEP5v66Q4xfmyVc1F-t2qwghi7kQ5sp6CYGFiqxzY/edit?usp=sharing)) | 16.12.2026 | — | — |
+| Эмбеддеры и RAG ([Презентация](https://docs.google.com/presentation/d/1j1PEP5v66Q4xfmyVc1F-t2qwghi7kQ5sp6CYGFiqxzY/edit?usp=sharing)) | 16.12.2026 | [Хвостик RLHF и квантизации](https://drive.google.com/file/d/198D2ilsPMQx5WS-5_UtNdtmbx1AkZcVF/view?usp=sharing) | 18.12.2026 | 
 | __НОВЫЙ ГОД__ |
 | Инфраструктура 1: железо и рядом | [TBA] | — | — |
 | Инфраструктура 2: математика и алгоритмы | [TBA] | — | — |
@@ -37,7 +37,7 @@
 
 | ДЗ | Тема | Задание | Куда сдавать | Дедлайн |
 | --- | --- | --- | --- | --- |
-| ДЗ1 | [TBA] | [TBA] | [TBA] | [TBA] |
+| ДЗ1 | Fine-tuning | [Тетрадка](https://drive.google.com/file/d/1Sfo8Lxjv3iDOnyN_5YIc3hQtRIooISye/view?usp=sharing) | [TBA] | 15.01.2027 |
 | ДЗ2 | [TBA] | [TBA] | [TBA] | [TBA] |
 | ДЗ3 | [TBA] | [TBA] | [TBA] | [TBA] |
 | ДЗ4 | [TBA] | [TBA] | [TBA] | [TBA] |
