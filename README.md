@@ -37,7 +37,7 @@
 
 | ДЗ | Тема | Задание | Куда сдавать | Дедлайн |
 | --- | --- | --- | --- | --- |
-| ДЗ1 | Fine-tuning | [Тетрадка](https://drive.google.com/file/d/1Sfo8Lxjv3iDOnyN_5YIc3hQtRIooISye/view?usp=sharing) | [TBA] | 15.01.2027 |
+| ДЗ1 | Fine-tuning | [Тетрадка](https://drive.google.com/file/d/1Sfo8Lxjv3iDOnyN_5YIc3hQtRIooISye/view?usp=sharing) | [Форма](https://forms.gle/rbYW2vLEJJRbBeLt7) | 15.01.2027 |
 | ДЗ2 | [TBA] | [TBA] | [TBA] | [TBA] |
 | ДЗ3 | [TBA] | [TBA] | [TBA] | [TBA] |
 | ДЗ4 | [TBA] | [TBA] | [TBA] | [TBA] |
